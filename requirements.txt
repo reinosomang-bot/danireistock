@@ -1,9 +1,7 @@
-fastapi
-uvicorn
-pandas
+yt-dlp
+moviepy
+openai-whisper
+mediapipe
 numpy
-numpy-financial
-python-multipart
-streamlit
-plotly
-watchdog
+torch
+opencv-python
