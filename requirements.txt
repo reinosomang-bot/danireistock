@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+numpy
+numpy-financial
+python-multipart
+streamlit
+plotly
+watchdog
